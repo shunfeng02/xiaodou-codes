@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shunfeng02.github.io/xiaodou-codes/sitemap.xml

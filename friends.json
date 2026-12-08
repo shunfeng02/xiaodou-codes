@@ -1,0 +1,13 @@
+{
+  "title": "自有站点 · 站长推荐",
+  "note": "一站直达 · 自适应布局",
+  "links": [
+    { "icon": "💬", "name": "TG恰瓜新鲜事", "desc": "社区交流 · 话题分享", "href": "https://liaotian.niuma.club/" },
+    { "icon": "💰", "name": "副业资源站", "desc": "副业实战 · 资源教程", "href": "https://z.niuma.club/" },
+    { "icon": "🤖", "name": "AI福利门户", "desc": "AI工具 · 福利更新", "href": "https://baby.niuma.club/" },
+    { "icon": "🔎", "name": "全网搜索", "desc": "全网资源 · 一搜直达", "href": "https://wangzhuan.niuma.club/" },
+    { "icon": "🧭", "name": "TG站点导航", "desc": "TG频道群组 · 一站直达", "href": "https://daohang.niuma.club/" },
+    { "icon": "📝", "name": "TG博客专栏", "desc": "TG频道运营 · 文章记录", "href": "https://blog.daohang.niuma.club/" },
+    { "icon": "📚", "name": "TG知识库", "desc": "TG文档百科 · 使用指南", "href": "https://wiki.daohang.niuma.club/" }
+  ]
+}
