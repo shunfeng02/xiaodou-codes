@@ -5,6 +5,25 @@
 - 站点：https://baby.niuma.club/codes/
 - 数据：根目录的 [`codes.json`](./codes.json)
 
+## 本地运行（部署到桌面）
+
+纯静态站点，无需安装任何依赖、无需构建、无后端。
+
+1. 克隆或下载本仓库，保留 `index.html` 与 `codes.json` 在同一目录。
+2. 在该目录启动一个静态服务器：
+
+   ```
+   python3 -m http.server 8080
+   ```
+
+3. 浏览器打开 http://localhost:8080/
+
+> 不要直接双击 `index.html` 用 `file://` 打开，否则浏览器会拦截 `codes.json` 的读取，榜单为空。
+
+## 部署到线上
+
+把整个目录放到任意静态托管（Nginx / GitHub Pages / 对象存储均可），保持 `index.html`、`codes.json`、`friends.json` 同目录即可，无需后端。
+
 ## 更新数据
 
 巡检只需改 `codes.json`，不必改 `index.html`。页面每 60 秒会重新拉取该文件。
