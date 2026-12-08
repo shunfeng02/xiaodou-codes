@@ -1,8 +1,8 @@
-# 小豆邀请码抓码站
+# 盘神邀请码抓码站
 
-社区收集的豆包「小豆」邀请码，来自 X 上的公开分享帖。**这不是豆包或字节跳动的官方网站。**
+本站由 **盘神资源站** 整理维护，聚合收录可用邀请码，定时巡检更新，页面每分钟自动刷新。一码只能使用一次，请尽快尝试。
 
-- 站点：https://shunfeng02.github.io/xiaodou-codes/
+- 站点：https://baby.niuma.club/codes/
 - 数据：根目录的 [`codes.json`](./codes.json)
 
 ## 更新数据
@@ -12,7 +12,7 @@
 字段说明：
 
 - `lastUpdated`：本次写入时间，须标注「北京时间」
-- `lastSinceId`：下次在 X 搜索时使用的 `since_id`
+- `lastSinceId`：下次增量抓取时使用的游标 `since_id`
 - `codes`：邀请码数组，新码放在最前面。同一 `code` 不要重复，只更新 `replyCount` / `status` / `note`
 - `status` 取值：`maybe_available`（可能可用）、`maybe_used`（可能已用）、`confirmed_used`（已确认被用）
 
