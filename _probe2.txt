@@ -1,2 +1,0 @@
-<div class="x">hello & <b>bold</b></div>
-line2
